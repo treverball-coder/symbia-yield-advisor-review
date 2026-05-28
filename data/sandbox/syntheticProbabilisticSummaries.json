@@ -1,0 +1,293 @@
+{
+  "artifact_type": "phase4f_reviewer_safe_probabilistic_summaries",
+  "disclosure_level": "reviewer_safe",
+  "synthetic_demo_only": true,
+  "adapter_boundary_notice": "Reviewer-safe synthetic overlay only. Protected internal mechanics are intentionally excluded.",
+  "summaries": [
+    {
+      "scenario_id": "baseline",
+      "scenario_label": "Baseline",
+      "disclosure_level": "reviewer_safe",
+      "synthetic_demo_only": true,
+      "qualitative_uncertainty_label": "low",
+      "synthetic_retained_interval_label": "No synthetic retained interval; baseline is the local reference case.",
+      "fragility_label": "not_applicable",
+      "driver_categories": [
+        "time_horizon"
+      ],
+      "sensitivity_explanation": "Baseline remains a reference state for comparison; no intervention signal is interpreted as a funded-prevention opportunity.",
+      "signal_strength_label": "none",
+      "scenario_comparison_posture": "baseline_reference",
+      "influence_map_highlight_state": {
+        "highlighted_node_ids": [
+          "node_baseline_reference"
+        ],
+        "highlighted_edge_ids": [],
+        "changed_stage_ids": [
+          "stage_reference"
+        ],
+        "hotspot_stage_ids": []
+      },
+      "disclosure_flags": {
+        "synthetic_sandbox": true,
+        "reviewer_safe": true,
+        "local_calculation_only": true,
+        "live_customer_data_allowed": false,
+        "production_api_allowed": false,
+        "pilot_calibrated": false,
+        "production_recommendation": false,
+        "protected_mechanics_excluded": true,
+        "phase5_production_architecture_deferred": true,
+        "synthetic_probabilistic_overlay_only": true,
+        "live_probabilistic_runtime": false
+      }
+    },
+    {
+      "scenario_id": "high_risk_only",
+      "scenario_label": "High Risk Only",
+      "disclosure_level": "reviewer_safe",
+      "synthetic_demo_only": true,
+      "qualitative_uncertainty_label": "moderate",
+      "synthetic_retained_interval_label": "Synthetic retained interval: narrow-to-moderate spread around high-risk deployment signal.",
+      "fragility_label": "moderate_fragility",
+      "driver_categories": [
+        "preventable_opportunity",
+        "program_cost",
+        "attribution_visibility"
+      ],
+      "sensitivity_explanation": "The signal is concentrated in high-risk covered members and remains sensitive to program cost and attribution visibility assumptions.",
+      "signal_strength_label": "moderate",
+      "scenario_comparison_posture": "synthetic_signal_with_fragility",
+      "influence_map_highlight_state": {
+        "highlighted_node_ids": [
+          "node_preventable_opportunity",
+          "node_attribution_visibility",
+          "node_retained_value"
+        ],
+        "highlighted_edge_ids": [
+          "edge_deltaC_q",
+          "edge_A_rho"
+        ],
+        "changed_stage_ids": [
+          "stage_deltaC",
+          "stage_A_t",
+          "stage_rho_t"
+        ],
+        "hotspot_stage_ids": [
+          "stage_attribution_visibility"
+        ]
+      },
+      "disclosure_flags": {
+        "synthetic_sandbox": true,
+        "reviewer_safe": true,
+        "local_calculation_only": true,
+        "live_customer_data_allowed": false,
+        "production_api_allowed": false,
+        "pilot_calibrated": false,
+        "production_recommendation": false,
+        "protected_mechanics_excluded": true,
+        "phase5_production_architecture_deferred": true,
+        "synthetic_probabilistic_overlay_only": true,
+        "live_probabilistic_runtime": false
+      }
+    },
+    {
+      "scenario_id": "rising_high",
+      "scenario_label": "Rising + High",
+      "disclosure_level": "reviewer_safe",
+      "synthetic_demo_only": true,
+      "qualitative_uncertainty_label": "moderate",
+      "synthetic_retained_interval_label": "Synthetic retained interval: moderate spread with broader deployment sensitivity.",
+      "fragility_label": "moderate_fragility",
+      "driver_categories": [
+        "deployment_coverage",
+        "action_emergence",
+        "attribution_visibility"
+      ],
+      "sensitivity_explanation": "The overlay flags sensitivity to coverage mix and the emergence of action-visible value before attribution filtering.",
+      "signal_strength_label": "moderate",
+      "scenario_comparison_posture": "demonstrative_comparison_only",
+      "influence_map_highlight_state": {
+        "highlighted_node_ids": [
+          "node_deployment_coverage",
+          "node_q_t",
+          "node_A_t"
+        ],
+        "highlighted_edge_ids": [
+          "edge_coverage_deltaC",
+          "edge_q_A"
+        ],
+        "changed_stage_ids": [
+          "stage_q_t",
+          "stage_A_t"
+        ],
+        "hotspot_stage_ids": [
+          "stage_q_t"
+        ]
+      },
+      "disclosure_flags": {
+        "synthetic_sandbox": true,
+        "reviewer_safe": true,
+        "local_calculation_only": true,
+        "live_customer_data_allowed": false,
+        "production_api_allowed": false,
+        "pilot_calibrated": false,
+        "production_recommendation": false,
+        "protected_mechanics_excluded": true,
+        "phase5_production_architecture_deferred": true,
+        "synthetic_probabilistic_overlay_only": true,
+        "live_probabilistic_runtime": false
+      }
+    },
+    {
+      "scenario_id": "full_panel",
+      "scenario_label": "Full Panel",
+      "disclosure_level": "reviewer_safe",
+      "synthetic_demo_only": true,
+      "qualitative_uncertainty_label": "elevated",
+      "synthetic_retained_interval_label": "Synthetic retained interval: wider spread because coverage expansion increases both opportunity and cost exposure.",
+      "fragility_label": "fragile",
+      "driver_categories": [
+        "deployment_coverage",
+        "program_cost",
+        "contract_realization"
+      ],
+      "sensitivity_explanation": "Full-panel deployment creates a larger synthetic opportunity surface but also makes retained economics more sensitive to cost and realization drag.",
+      "signal_strength_label": "moderate",
+      "scenario_comparison_posture": "synthetic_signal_with_fragility",
+      "influence_map_highlight_state": {
+        "highlighted_node_ids": [
+          "node_deployment_coverage",
+          "node_program_cost",
+          "node_contract_realization"
+        ],
+        "highlighted_edge_ids": [
+          "edge_cost_roi",
+          "edge_A_rho"
+        ],
+        "changed_stage_ids": [
+          "stage_deltaC",
+          "stage_rho_t"
+        ],
+        "hotspot_stage_ids": [
+          "stage_program_cost",
+          "stage_rho_t"
+        ]
+      },
+      "disclosure_flags": {
+        "synthetic_sandbox": true,
+        "reviewer_safe": true,
+        "local_calculation_only": true,
+        "live_customer_data_allowed": false,
+        "production_api_allowed": false,
+        "pilot_calibrated": false,
+        "production_recommendation": false,
+        "protected_mechanics_excluded": true,
+        "phase5_production_architecture_deferred": true,
+        "synthetic_probabilistic_overlay_only": true,
+        "live_probabilistic_runtime": false
+      }
+    },
+    {
+      "scenario_id": "high_risk_stronger_intervention",
+      "scenario_label": "High Risk / Stronger Intervention",
+      "disclosure_level": "reviewer_safe",
+      "synthetic_demo_only": true,
+      "qualitative_uncertainty_label": "high",
+      "synthetic_retained_interval_label": "Synthetic retained interval: wider upside/downside spread due to stronger-effect and higher-cost assumptions.",
+      "fragility_label": "fragile",
+      "driver_categories": [
+        "preventable_opportunity",
+        "program_cost",
+        "contract_realization",
+        "time_horizon"
+      ],
+      "sensitivity_explanation": "The stronger intervention case may show a higher synthetic signal but carries higher fragility because cost, timing, and realization assumptions matter more.",
+      "signal_strength_label": "strong",
+      "scenario_comparison_posture": "synthetic_signal_with_fragility",
+      "influence_map_highlight_state": {
+        "highlighted_node_ids": [
+          "node_preventable_opportunity",
+          "node_program_cost",
+          "node_contract_realization",
+          "node_time_horizon"
+        ],
+        "highlighted_edge_ids": [
+          "edge_deltaC_q",
+          "edge_cost_roi",
+          "edge_A_rho"
+        ],
+        "changed_stage_ids": [
+          "stage_deltaC",
+          "stage_q_t",
+          "stage_rho_t"
+        ],
+        "hotspot_stage_ids": [
+          "stage_program_cost",
+          "stage_contract_realization"
+        ]
+      },
+      "disclosure_flags": {
+        "synthetic_sandbox": true,
+        "reviewer_safe": true,
+        "local_calculation_only": true,
+        "live_customer_data_allowed": false,
+        "production_api_allowed": false,
+        "pilot_calibrated": false,
+        "production_recommendation": false,
+        "protected_mechanics_excluded": true,
+        "phase5_production_architecture_deferred": true,
+        "synthetic_probabilistic_overlay_only": true,
+        "live_probabilistic_runtime": false
+      }
+    },
+    {
+      "scenario_id": "rising_focus",
+      "scenario_label": "Rising Focus",
+      "disclosure_level": "reviewer_safe",
+      "synthetic_demo_only": true,
+      "qualitative_uncertainty_label": "moderate",
+      "synthetic_retained_interval_label": "Synthetic retained interval: moderate spread with sensitivity to emergence timing.",
+      "fragility_label": "moderate_fragility",
+      "driver_categories": [
+        "action_emergence",
+        "deployment_coverage",
+        "time_horizon"
+      ],
+      "sensitivity_explanation": "The rising-risk focus is most sensitive to whether upstream action emerges early enough to remain visible within the synthetic time horizon.",
+      "signal_strength_label": "moderate",
+      "scenario_comparison_posture": "demonstrative_comparison_only",
+      "influence_map_highlight_state": {
+        "highlighted_node_ids": [
+          "node_q_t",
+          "node_deployment_coverage",
+          "node_time_horizon"
+        ],
+        "highlighted_edge_ids": [
+          "edge_coverage_deltaC",
+          "edge_deltaC_q"
+        ],
+        "changed_stage_ids": [
+          "stage_q_t",
+          "stage_time"
+        ],
+        "hotspot_stage_ids": [
+          "stage_q_t"
+        ]
+      },
+      "disclosure_flags": {
+        "synthetic_sandbox": true,
+        "reviewer_safe": true,
+        "local_calculation_only": true,
+        "live_customer_data_allowed": false,
+        "production_api_allowed": false,
+        "pilot_calibrated": false,
+        "production_recommendation": false,
+        "protected_mechanics_excluded": true,
+        "phase5_production_architecture_deferred": true,
+        "synthetic_probabilistic_overlay_only": true,
+        "live_probabilistic_runtime": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "artifact_type": "phase5c_seeded_synthetic_monte_carlo_runtime_defaults",
+  "artifact_version": "v0.1",
+  "calculation_mode": "local_synthetic_probabilistic",
+  "phase_scope": "seeded_synthetic_runtime_infrastructure_only",
+  "not_in_scope": [
+    "full_stage_pathway_propagation",
+    "posterior_updating_from_observed_evidence",
+    "production_api",
+    "real_data",
+    "pilot_calibration",
+    "production_recommendation"
+  ],
+  "run_config": {
+    "seed": 52026,
+    "draw_count": 1000,
+    "max_draw_count": 2000,
+    "interval_style": "p05_p50_p95",
+    "local_only": true,
+    "synthetic_demo_only": true,
+    "scaffold_only": false,
+    "full_monte_carlo_runtime": true
+  },
+  "runtime_boundary": {
+    "deterministic_engine_control_layer": true,
+    "deterministic_outputs_not_overwritten": true,
+    "q_a_rho_separation_required": true,
+    "full_pathway_propagation_deferred_to_phase5d": true
+  },
+  "default_uncertainty_profile": {
+    "uplift": { "enabled": true, "lower_multiplier": 0.9, "upper_multiplier": 1.1, "reviewer_safe_label": "placeholder" },
+    "q_t": { "enabled": true, "lower_multiplier": 0.9, "upper_multiplier": 1.1, "reviewer_safe_label": "placeholder" },
+    "A_t": { "enabled": true, "lower_multiplier": 0.9, "upper_multiplier": 1.1, "reviewer_safe_label": "placeholder" },
+    "rho_t": { "enabled": true, "lower_multiplier": 0.9, "upper_multiplier": 1.1, "reviewer_safe_label": "placeholder" },
+    "program_cost": { "enabled": true, "lower_multiplier": 0.95, "upper_multiplier": 1.05, "reviewer_safe_label": "placeholder" },
+    "cost_basis": { "enabled": true, "lower_multiplier": 0.95, "upper_multiplier": 1.05, "reviewer_safe_label": "placeholder" }
+  },
+  "disclosure_status": {
+    "disclosure_level": "reviewer_safe",
+    "calculation_mode": "local_synthetic_probabilistic",
+    "synthetic_demo_only": true,
+    "local_only": true,
+    "scaffold_only": false,
+    "full_monte_carlo_runtime": true,
+    "not_pilot_calibrated": true,
+    "real_customer_data_allowed": false,
+    "live_customer_data_allowed": false,
+    "no_production_api": true,
+    "no_production_recommendation": true,
+    "protected_mechanics_excluded": true,
+    "live_update_from_observed_evidence": false,
+    "production_controller_outputs_excluded": true,
+    "protected_internals_allowed": false
+  }
+}

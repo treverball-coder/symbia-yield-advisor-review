@@ -1,0 +1,53 @@
+{
+  "name": "symbia-yield-static-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "phase4d:parity": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4d-parity-check.js",
+    "phase4e:state-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4e-state-check.js",
+    "phase4f:adapter-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4f-probabilistic-adapter-check.js",
+    "phase4g:dynamic-wiring-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4g-dynamic-wiring-check.js",
+    "phase4h:comparison-governance-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4h-comparison-governance-check.js",
+    "phase4i:influence-map-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4i-influence-map-check.js",
+    "phase4j:validation-disclosure-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4j-validation-disclosure-check.js",
+    "phase4k:final-qa-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4k-final-qa-check.js",
+    "phase4m:local-readiness-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4m-local-readiness-check.js",
+    "phase4m1:academic-ui-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4m1-academic-ui-check.js",
+    "phase4m2:comprehensive-ui-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4m2-comprehensive-ui-check.js",
+    "phase4m3:interactive-comprehension-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4m3-interactive-comprehension-check.js",
+    "phase4m4:workbench-density-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4m4-workbench-density-check.js",
+    "phase4m5:deacademicized-workbench-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4m5-deacademicized-workbench-check.js",
+    "phase4m6:scenario-workbench-clarity-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4m6-scenario-workbench-clarity-check.js",
+    "phase4m7:advisor-readiness-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4m7-advisor-readiness-check.js",
+    "phase4m8:freeze-readiness-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4m8-freeze-probabilistic-readiness-check.js",
+    "phase4m9:final-freeze-interpretation-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase4m9-final-freeze-interpretation-check.js",
+    "phase5b:scaffold-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase5b-probabilistic-scaffold-check.js",
+    "phase5c:runtime-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase5c-runtime-check.js",
+    "phase5d:propagation-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase5d-propagation-check.js",
+    "phase5e:economic-summary-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase5e-economic-summary-check.js",
+    "phase5f:qa-harness": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase5f-full-runtime-qa-harness.js",
+    "phase5g:ui-integration-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase5g-ui-integration-check.js",
+    "phase5h:reviewer-packet-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase5h-reviewer-packet-check.js",
+    "phase5i:final-freeze-check": "tsc -p tsconfig.phase4d.json && node .phase4d-build/scripts/phase5i-final-freeze-check.js"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.0.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.6.0"
+  }
+}

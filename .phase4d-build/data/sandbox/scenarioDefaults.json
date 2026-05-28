@@ -1,0 +1,219 @@
+{
+    "sandbox_metadata": {
+        "sandbox_id": "symbia-yield-phase4c-deterministic-local-engine",
+        "sandbox_version": "Phase 4C v0.1",
+        "source_demo_version": "Step 7I.1 static reviewer-safe demo",
+        "calculation_mode": "local_synthetic_deterministic",
+        "maturity_status": "synthetic_sandbox_not_pilot_calibrated",
+        "max_scenarios": 6,
+        "standard_notice": "Static reviewer-safe demo extended with local deterministic TypeScript engine. No production API, no real customer data, no pilot calibration."
+    },
+    "base_inputs": {
+        "years": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+        ],
+        "uplift_multipliers": [
+            0.5,
+            0.75,
+            1.0,
+            0.9,
+            0.8,
+            0.75,
+            0.7,
+            0.65,
+            0.6,
+            0.55
+        ],
+        "tiers": [
+            {
+                "tier": "Low",
+                "share": 0.7,
+                "pmpm_base": 150.0,
+                "pcf": 0.08,
+                "elasticity": 1.0
+            },
+            {
+                "tier": "Rising",
+                "share": 0.2,
+                "pmpm_base": 500.0,
+                "pcf": 0.18,
+                "elasticity": 0.9
+            },
+            {
+                "tier": "High",
+                "share": 0.1,
+                "pmpm_base": 1500.0,
+                "pcf": 0.3,
+                "elasticity": 0.8
+            }
+        ],
+        "population_n": 10000.0,
+        "discount_rate": 0.08
+    },
+    "scenarios": [
+        {
+            "scenario_id": "baseline",
+            "scenario_label": "Baseline",
+            "scenario_type": "baseline",
+            "intervention_label": "None",
+            "notes": "no intervention",
+            "inputs": {
+                "scenario_id": "baseline",
+                "scenario_label": "Baseline",
+                "population_n": 10000.0,
+                "uplift": 0.0,
+                "program_cost_pmpy": 0.0,
+                "coverage": {
+                    "Low": 0.0,
+                    "Rising": 0.0,
+                    "High": 0.0
+                },
+                "q_t_scalar": 0.9,
+                "A_t_scalar": 0.75,
+                "rho_t_scalar": 0.8,
+                "discount_rate": 0.08,
+                "time_horizon_years": 10
+            }
+        },
+        {
+            "scenario_id": "high_risk_only",
+            "scenario_label": "High Risk Only",
+            "scenario_type": "synthetic_comparison",
+            "intervention_label": "Intervention A",
+            "notes": "treat only high risk",
+            "inputs": {
+                "scenario_id": "high_risk_only",
+                "scenario_label": "High Risk Only",
+                "population_n": 10000.0,
+                "uplift": 0.15,
+                "program_cost_pmpy": 120.0,
+                "coverage": {
+                    "Low": 0.0,
+                    "Rising": 0.0,
+                    "High": 1.0
+                },
+                "q_t_scalar": 0.9,
+                "A_t_scalar": 0.75,
+                "rho_t_scalar": 0.8,
+                "discount_rate": 0.08,
+                "time_horizon_years": 10
+            }
+        },
+        {
+            "scenario_id": "rising_high",
+            "scenario_label": "Rising + High",
+            "scenario_type": "synthetic_comparison",
+            "intervention_label": "Intervention A",
+            "notes": "partial rising + full high",
+            "inputs": {
+                "scenario_id": "rising_high",
+                "scenario_label": "Rising + High",
+                "population_n": 10000.0,
+                "uplift": 0.15,
+                "program_cost_pmpy": 120.0,
+                "coverage": {
+                    "Low": 0.0,
+                    "Rising": 0.5,
+                    "High": 1.0
+                },
+                "q_t_scalar": 0.9,
+                "A_t_scalar": 0.75,
+                "rho_t_scalar": 0.8,
+                "discount_rate": 0.08,
+                "time_horizon_years": 10
+            }
+        },
+        {
+            "scenario_id": "full_panel",
+            "scenario_label": "Full Panel",
+            "scenario_type": "synthetic_comparison",
+            "intervention_label": "Intervention A",
+            "notes": "all tiers treated",
+            "inputs": {
+                "scenario_id": "full_panel",
+                "scenario_label": "Full Panel",
+                "population_n": 10000.0,
+                "uplift": 0.15,
+                "program_cost_pmpy": 120.0,
+                "coverage": {
+                    "Low": 1.0,
+                    "Rising": 1.0,
+                    "High": 1.0
+                },
+                "q_t_scalar": 0.9,
+                "A_t_scalar": 0.75,
+                "rho_t_scalar": 0.8,
+                "discount_rate": 0.08,
+                "time_horizon_years": 10
+            }
+        },
+        {
+            "scenario_id": "high_risk_stronger_intervention",
+            "scenario_label": "High Risk / Stronger Intervention",
+            "scenario_type": "synthetic_comparison",
+            "intervention_label": "Intervention B",
+            "notes": "stronger/high cost",
+            "inputs": {
+                "scenario_id": "high_risk_stronger_intervention",
+                "scenario_label": "High Risk / Stronger Intervention",
+                "population_n": 10000.0,
+                "uplift": 0.25,
+                "program_cost_pmpy": 180.0,
+                "coverage": {
+                    "Low": 0.0,
+                    "Rising": 0.0,
+                    "High": 1.0
+                },
+                "q_t_scalar": 0.9,
+                "A_t_scalar": 0.75,
+                "rho_t_scalar": 0.8,
+                "discount_rate": 0.08,
+                "time_horizon_years": 10
+            }
+        },
+        {
+            "scenario_id": "rising_focus",
+            "scenario_label": "Rising Focus",
+            "scenario_type": "synthetic_comparison",
+            "intervention_label": "Intervention C",
+            "notes": "rising-focused",
+            "inputs": {
+                "scenario_id": "rising_focus",
+                "scenario_label": "Rising Focus",
+                "population_n": 10000.0,
+                "uplift": 0.12,
+                "program_cost_pmpy": 100.0,
+                "coverage": {
+                    "Low": 0.0,
+                    "Rising": 1.0,
+                    "High": 0.5
+                },
+                "q_t_scalar": 0.9,
+                "A_t_scalar": 0.75,
+                "rho_t_scalar": 0.8,
+                "discount_rate": 0.08,
+                "time_horizon_years": 10
+            }
+        }
+    ],
+    "disclosure_status": {
+        "synthetic_sandbox": true,
+        "reviewer_safe": true,
+        "local_calculation_only": true,
+        "live_customer_data_allowed": false,
+        "production_api_allowed": false,
+        "pilot_calibrated": false,
+        "production_recommendation": false,
+        "protected_mechanics_excluded": true,
+        "phase5_production_architecture_deferred": true
+    }
+}

@@ -1,0 +1,38 @@
+{
+  "artifact_type": "phase5b_probabilistic_schema_scaffold_fixture",
+  "artifact_version": "v0.1",
+  "fixture_scope": "compile_and_validation_only",
+  "calculation_mode": "local_synthetic_probabilistic",
+  "expected_stage_order": [
+    "DeltaC_t",
+    "q_t",
+    "A_t",
+    "rho_t",
+    "retained_economics",
+    "ROI"
+  ],
+  "expected_runtime_metadata": {
+    "engine_version": "phase5b_schema_scaffold_v0_1",
+    "scaffold_only": true,
+    "full_monte_carlo_runtime": false,
+    "local_only": true,
+    "synthetic_only": true
+  },
+  "expected_disclosure_status": {
+    "disclosure_level": "reviewer_safe",
+    "calculation_mode": "local_synthetic_probabilistic",
+    "synthetic_demo_only": true,
+    "local_only": true,
+    "scaffold_only": true,
+    "full_monte_carlo_runtime": false,
+    "not_pilot_calibrated": true,
+    "real_customer_data_allowed": false,
+    "live_customer_data_allowed": false,
+    "no_production_api": true,
+    "no_production_recommendation": true,
+    "protected_mechanics_excluded": true,
+    "live_update_from_observed_evidence": false,
+    "production_controller_outputs_excluded": true,
+    "protected_internals_allowed": false
+  }
+}

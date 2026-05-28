@@ -1,0 +1,9 @@
+{
+  "sandbox_id": "symbia-yield-phase4c-deterministic-local-engine",
+  "sandbox_version": "Phase 4C v0.1",
+  "source_demo_version": "Step 7I.1 static reviewer-safe demo",
+  "calculation_mode": "local_synthetic_deterministic",
+  "maturity_status": "synthetic_sandbox_not_pilot_calibrated",
+  "max_scenarios": 6,
+  "standard_notice": "Static reviewer-safe demo extended with local deterministic TypeScript engine. No production API, no real customer data, no pilot calibration."
+}

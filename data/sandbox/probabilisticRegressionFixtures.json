@@ -1,0 +1,50 @@
+{
+  "fixture_version": "phase5f_probabilistic_regression_v0_1",
+  "scope": "reviewer_safe_regression_expectations_only",
+  "calculation_mode": "local_synthetic_probabilistic",
+  "synthetic_regression_only": true,
+  "not_actuarial_truth": true,
+  "seed_values": {
+    "primary_seed": 52030,
+    "alternate_seed": 52031
+  },
+  "draw_count": 1000,
+  "expected_stage_order": [
+    "DeltaC_t",
+    "q_t",
+    "A_t",
+    "rho_t",
+    "retained_economics",
+    "ROI"
+  ],
+  "expected_core_pathway_order": [
+    "DeltaC_t",
+    "q_t",
+    "A_t",
+    "rho_t"
+  ],
+  "expected_status_flags": {
+    "deterministic_parity_required": true,
+    "same_seed_reproducible": true,
+    "different_seed_changes_probabilistic_summary_when_signal_nonzero": true,
+    "intervals_ordered": true,
+    "threshold_probabilities_bounded": true,
+    "q_a_rho_separation_preserved": true,
+    "deterministic_values_not_overwritten": true,
+    "local_synthetic_probabilistic": true,
+    "synthetic_demo_only": true,
+    "not_pilot_calibrated": true,
+    "no_real_customer_data": true,
+    "no_production_api": true,
+    "no_production_recommendation": true,
+    "protected_mechanics_excluded": true
+  },
+  "scenarios": [
+    { "scenario_id": "baseline", "expected_output_presence": true },
+    { "scenario_id": "high_risk_only", "expected_output_presence": true },
+    { "scenario_id": "rising_high", "expected_output_presence": true },
+    { "scenario_id": "full_panel", "expected_output_presence": true },
+    { "scenario_id": "high_risk_stronger_intervention", "expected_output_presence": true },
+    { "scenario_id": "rising_focus", "expected_output_presence": true }
+  ]
+}

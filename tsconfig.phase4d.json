@@ -1,0 +1,51 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "outDir": ".phase4d-build",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "scripts/phase4d-parity-check.ts",
+    "scripts/phase4e-state-check.ts",
+    "lib/sandbox/**/*.ts",
+    "lib/constants/**/*.ts",
+    "scripts/phase4d-node-shims.d.ts",
+    "scripts/phase4f-probabilistic-adapter-check.ts",
+    "scripts/phase4g-dynamic-wiring-check.ts",
+    "lib/validation/**/*.ts",
+    "scripts/phase4h-comparison-governance-check.ts",
+    "scripts/phase4i-influence-map-check.ts",
+    "scripts/phase4j-validation-disclosure-check.ts",
+    "scripts/phase4k-final-qa-check.ts",
+    "scripts/phase4m-local-readiness-check.ts",
+    "scripts/phase4m1-academic-ui-check.ts",
+    "scripts/phase4m2-comprehensive-ui-check.ts",
+    "scripts/phase4m3-interactive-comprehension-check.ts",
+    "scripts/phase4m4-workbench-density-check.ts",
+    "scripts/phase4m5-deacademicized-workbench-check.ts",
+    "scripts/phase4m6-scenario-workbench-clarity-check.ts",
+    "scripts/phase4m7-advisor-readiness-check.ts",
+    "scripts/phase4m8-freeze-probabilistic-readiness-check.ts",
+    "scripts/phase4m9-final-freeze-interpretation-check.ts",
+    "scripts/phase5b-probabilistic-scaffold-check.ts",
+    "scripts/phase5c-runtime-check.ts",
+    "scripts/phase5d-propagation-check.ts",
+    "scripts/phase5e-economic-summary-check.ts",
+    "scripts/phase5f-full-runtime-qa-harness.ts",
+    "scripts/phase5g-ui-integration-check.ts",
+    "scripts/phase5h-reviewer-packet-check.ts",
+    "scripts/phase5i-final-freeze-check.ts"
+  ]
+}
